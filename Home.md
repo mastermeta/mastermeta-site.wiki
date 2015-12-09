@@ -1,6 +1,8 @@
 ---
+
 layout: wiki
 title:  "Wiki Home"
+
 ---
 Welcome to the mastermetadata wiki!
 
