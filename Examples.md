@@ -1,6 +1,8 @@
 ---
+
 layout: wiki
 title:  "Wiki Examples"
+
 ---
 Examples
 
